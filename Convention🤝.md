@@ -1,6 +1,24 @@
 ## 👋 Introduction 
 이 페이지에는 개발 시 지켜야 할 약속들을 기록합니다. 
 
+<br/>
+
+## 📝 PR 양식 
+Pull Request 양식은 아래와 같습니다. 
+```
+### ✨ 추가된 기능
+
+---
+
+###💡 새롭게 알게 된 점
+
+---
+
+###❓ 고민 중인 부분
+```
+
+<br/>
+
 ## 💬 Prefix
 commit시 [gitmoji](https://gitmoji.dev/)로 prefix를 표기합니다. 
 사용할 gitmoji는 commit 내용에 따라 아래와 같이 지정하였습니다. 
