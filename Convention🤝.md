@@ -49,6 +49,10 @@ commit시 [gitmoji](https://gitmoji.dev/)로 prefix를 표기합니다.
 
 🗃️ `:card_file_box` : 프로젝트 관리 측면의 모든 수정. 단, 제품 코드 수정이 없는 경우. (예 : 빌드 스크립트 수정, git 설정, 패키지 배포 설정 변경 등) commit prefix의 `project`와 동일. 
 
+➕ `:heavy_plus_sign` : 프로젝트 dependency 추가
+
+➖ `:heavy_minus_sign` : 프로젝트 dependency 제거
+
 🚑 `:ambulance` : hotfix 
 
 ⏪ `:rewind` : revert 명령어 사용.
