@@ -59,6 +59,8 @@ commit시 [gitmoji](https://gitmoji.dev/)로 prefix를 표기합니다.
 
 ⏪ `:rewind` : revert 명령어 사용.
 
+🚚 `:truck` : resource를 옮기거나 rename할 때 사용합니다. 
+
 🔀 : branch merge하기. 
 
 <hr/>
